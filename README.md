@@ -90,3 +90,12 @@ the run logs; to approximate the before state, delete the six tests whose names
 reference mutants/tie-breaks/zero-price and re-run Stryker.
 
 MIT. Public demo spec — no real pricing logic from anywhere.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Your AI's Tests Pass. Here's What They Don't Check](https://garyparker.dev/blog/mutation-testing-ai-generated-tests)
+- Video: [youtu.be/vVZ4kPkpfDc](https://youtu.be/vVZ4kPkpfDc)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
